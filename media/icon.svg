@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <title>HearError Icon</title>
+  <desc>Ear shape with an error spark for terminal and diagnostic alerts.</desc>
+
+  <g stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Ear outline -->
+    <path d="M12 4.25a5.25 5.25 0 0 0-5.25 5.25v2.15c0 1.86.98 3.58 2.58 4.53l1.25.74a1.4 1.4 0 0 1 .68 1.2 1.63 1.63 0 0 1-1.63 1.63H8.6"/>
+    <path d="M12 4.25a4.25 4.25 0 0 1 4.25 4.25c0 1.67-.97 3.18-2.47 3.87a1.8 1.8 0 0 0-1.03 1.64V15"/>
+    <path d="M9.8 10.95a2.2 2.2 0 1 1 4.4 0 2.2 2.2 0 0 1-1.32 2.02.9.9 0 0 0-.53.82v.56"/>
+  </g>
+
+  <!-- Error spark -->
+  <path
+    d="M17.45 6.15 16.1 9.2h1.95l-1.15 3.35 3.15-4.4H18.1l1.05-2z"
+    fill="currentColor"
+  />
+</svg>
