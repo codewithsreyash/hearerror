@@ -42,6 +42,10 @@ It can alert on:
 
 - Terminal fallback detection is pattern-based and may miss uncommon shell error formats.
 
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md) for development setup, quality checks, and pull request expectations.
+
 ## Release Notes
 
 ### 0.1.0
