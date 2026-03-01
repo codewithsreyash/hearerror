@@ -1,6 +1,6 @@
 {
   "name": "hearerror",
-  "publisher": "sreyash",
+  "publisher": "codewithsreyash",
   "displayName": "HearError",
   "description": "Play an alert sound when terminal commands or editor diagnostics fail.",
   "version": "0.1.0",
